@@ -1,4 +1,4 @@
-Welcome to the Chill wiki!
+Welcome to the NextUp wiki!
 
-# Chill Design Documents
+# NextUp Design Documents
 
