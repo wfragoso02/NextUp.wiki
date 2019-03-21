@@ -97,7 +97,7 @@
 
 
 
-### `Ideas`
+> ### `Ideas`
 
-1. A joins table fore `Genres` and `Videos` oppose 
-* change the `video_ids` on my `Genres` table to my joins table and vise versa for my `Video`s table with `genre_ids`
+> 1. A joins table for `Genres` and `Videos` oppose 
+> * change the `video_ids` on my `Genres` table to my joins table and vise versa for my `Video`s table with `genre_ids`
