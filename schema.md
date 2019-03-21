@@ -1,4 +1,7 @@
+![alt text](https://github.com/wfragoso02/NextUp/blob/master/app/assets/images/7eafeab6-7e83-4b28-844e-ec51cb2c46b9.png)
 # Schema
+---
+
 ## `Users`
 
 | Column name  | Data type | Details |
@@ -100,5 +103,5 @@
 
 > ### `Ideas`
 
-> 1. A joins table for `Genres` and `Videos` oppose 
+> 1. A joins table for `Genres` and `Videos`
 > * change the `video_ids` on my `Genres` table to my joins table and vise versa for my `Video`s table with `genre_ids`
