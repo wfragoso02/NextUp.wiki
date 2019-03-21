@@ -56,11 +56,11 @@
 | ------------- | ------------- | ------------- |
 | id | integer | not null, indexed, unique |
 | name | string | not null |
-| movies_id | integer | not null |
+| video_ids | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 1. Associations
-* has many movies
+* has many videos
 2. Indexed
 * on id (unique true)
 
@@ -93,3 +93,10 @@
 * on id (unique true)
 * on profile_id (foreign key)
 * on list_id (foreign key)
+
+
+
+
+### Ideas
+1. A joins table fore Genres and Videos oppose 
+* change the video_ids on my Genres table to my joins table and vise versa for my Videos table with genre_ids
