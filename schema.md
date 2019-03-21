@@ -1,5 +1,5 @@
 # Schema
-## Users
+## `Users`
 
 | Column name  | Data type | Details |
 | ------------- | ------------- | ------------- |
@@ -11,12 +11,12 @@
 | updated_at | datetime | not null |
 
 1. Associations 
-* has many profiles
+* has many `profiles`
 2. Index
-* on session_token (unique true)
-* on email (unique true)
+* on `session_token` (unique true)
+* on `email` (unique true)
 
-## Profiles
+## `Profiles`
 | Column name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, indexed |
@@ -26,14 +26,14 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 1. Associations
-* belongs to a User
-* has one list
-* has many list items
+* belongs to a `user`
+* has one `list`
+* has many `list_items`
 2. Indexed
-* on id (unique true)
-* on user_id (foreign key)
+* on `id` (unique true)
+* on `user_id` (foreign key)
 
-## Videos
+## `Videos`
 | Column name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, indexed, unique |
@@ -46,12 +46,12 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 1. Associations
-* has many genres
+* has many `genres`
 2. Indexed
-* on id (unique true)
-* on genre_ids (foreign key)
+* on `id` (unique true)
+* on `genre_ids` (foreign key)
 
-## Genre
+## `Genre`
 | Column name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, indexed, unique |
@@ -60,11 +60,11 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 1. Associations
-* has many videos
+* has many `videos`
 2. Indexed
-* on id (unique true)
+* on `id` (unique true)
 
-## Lists
+## `Lists`
 | Column name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, indexed |
@@ -72,13 +72,13 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 1. Associations 
-* belongs to a Profile
-* has many list-items
+* belongs to a `profile`
+* has many `list_items`
 2. Index
-* on id (unique true)
-* on profile_id (foreign key)
+* on `id` (unique true)
+* on `profile_id` (foreign key)
 
-## Lists-items
+## `Lists-items`
 | Column name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, indexed |
@@ -87,16 +87,17 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 1. Associations 
-* belongs to a Profile
-* belongs to a List
+* belongs to a `profile`
+* belongs to a `list`
 2. Index
-* on id (unique true)
-* on profile_id (foreign key)
-* on list_id (foreign key)
+* on `id` (unique true)
+* on `profile_id` (foreign key)
+* on `list_id` (foreign key)
 
 
 
 
-### Ideas
-1. A joins table fore Genres and Videos oppose 
-* change the video_ids on my Genres table to my joins table and vise versa for my Videos table with genre_ids
+### `Ideas`
+
+1. A joins table fore `Genres` and `Videos` oppose 
+* change the `video_ids` on my `Genres` table to my joins table and vise versa for my `Video`s table with `genre_ids`
