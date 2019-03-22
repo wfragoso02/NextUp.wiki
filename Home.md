@@ -4,3 +4,4 @@
 
 * [MVP List](https://github.com/wfragoso02/NextUp/wiki/MVP-list)
 * [Schema](https://github.com/wfragoso02/NextUp/wiki/schema)
+* [Sample State](https://github.com/wfragoso02/NextUp/wiki/sample-state)
