@@ -1,6 +1,6 @@
-Welcome to the NextUp wiki!
+![alt text](https://github.com/wfragoso02/NextUp/blob/master/app/assets/images/7eafeab6-7e83-4b28-844e-ec51cb2c46b9.png)
 
-# NextUp Design Documents
+# Design Documents
 
 * [MVP List](https://github.com/wfragoso02/NextUp/wiki/MVP-list)
 * [Schema](https://github.com/wfragoso02/NextUp/wiki/schema)
