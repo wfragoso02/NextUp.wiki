@@ -106,12 +106,3 @@
 2. Index
 * on `video_id` (foreign key)
 * on `list_id` (foreign key)
-
-
-
----
-
-> ### `Ideas`
-
-> 1. A joins table for `Genres` and `Videos`
-> * change the `video_ids` on my `Genres` table to my joins table and vise versa for my `Video`s table with `genre_ids`
