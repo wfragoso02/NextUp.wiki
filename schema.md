@@ -31,7 +31,6 @@
 1. Associations
 * belongs to a `user`
 * has one `list`
-* has many `list_items`
 2. Indexed
 * on `user_id` (foreign key)
 
