@@ -38,6 +38,9 @@
 | Column name  | Data type | Details |
 | ------------- | ------------- | ------------- |
 | id | integer | not null, unique |
+| image_url | string | no null |
+| video_url | string | not null |
+| mini_trailer_url | string | not null |
 | title | string | not null |
 | year | integer | not null |
 | description | text | not null |
