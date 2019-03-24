@@ -5,3 +5,5 @@
 * [MVP List](https://github.com/wfragoso02/NextUp/wiki/MVP-list)
 * [Schema](https://github.com/wfragoso02/NextUp/wiki/schema)
 * [Sample State](https://github.com/wfragoso02/NextUp/wiki/sample-state)
+* [Frontend Routes](https://github.com/wfragoso02/NextUp/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/wfragoso02/NextUp/wiki/Backend-Routes)
