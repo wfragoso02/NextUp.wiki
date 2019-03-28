@@ -13,12 +13,12 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
 * `/`
-  * Home
+  * Splash
 * `/login`
   * SessionForm
 * `/signup`
   * SessionForm
-* `/profiles`
+* `/home`
   * ProfileComponent
   * ProfileContainer
 * `/profiles/:profileId`
