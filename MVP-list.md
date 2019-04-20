@@ -1,4 +1,4 @@
-![alt text](https://github.com/wfragoso02/NextUp/blob/master/app/assets/images/7eafeab6-7e83-4b28-844e-ec51cb2c46b9.png)
+![alt text](https://github.com/wfragoso02/NextUp/blob/master/app/assets/images/logo1.png)
 # MVP List
 NextUp, a Netflix clone, is a video streaming app that allows users to watch the trailers of their favorite superhero films or shows.
 
